@@ -1,0 +1,37 @@
+name: do_nothing
+description: "A minimalist Flutter app for stillness, guided breathing, and ambient sound meditation."
+publish_to: 'none'
+version: 1.0.3+3
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^2.0.0
+  sensors_plus: ^7.1.1
+  permission_handler: ^13.1.1
+  shared_preferences: ^2.2.3
+  record: ^6.2.1
+  path_provider: ^2.1.2
+  provider: ^6.1.2
+  logger: ^2.4.0
+  dartz: ^0.10.1
+  audioplayers: ^6.1.0
+  flutter_local_notifications: ^23.2.0
+  timezone: ^0.11.2
+
+dependency_overrides:
+  record_linux: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
